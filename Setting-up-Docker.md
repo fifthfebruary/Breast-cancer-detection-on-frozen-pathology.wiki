@@ -13,6 +13,7 @@
   * $ cd docker-data-science
   * $ touch Dockerfile
 * Write Dockerfile according to (https://towardsdatascience.com/docker-for-data-science-9c0ce73e8263)
+* Make sure to stop running jupyter notebook
 * Run command again following steps below
   * $ docker build -t docker-data-science .
     * This step consumes a bit more time
