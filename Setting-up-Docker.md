@@ -1,4 +1,4 @@
-# Setting up Docker for ML
+# Setting up Docker for Machine Learning
 
 ## References. 
 1. Docker for Data Science - Set up Docker on Mac
