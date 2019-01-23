@@ -18,6 +18,6 @@
     * This step consumes a bit more time
   * $ docker images
   * $ docker run --name docker-data-science -p 8888:8888 -v "$PWD/notebooks:/opt/notebooks" -d docker-data-science
-    * This command makes you able to run container based on out new image
+    * This command makes you able to run container based on our new image
 * Go to your local directory where your Dockerfile was created. Then you will see the new sub-directory 'notebooks'. You can see the same one on your jupyter notebook.
   * The sub-directory 'notebooks' is the place where your container is running 
